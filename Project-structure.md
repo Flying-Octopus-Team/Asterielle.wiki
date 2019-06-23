@@ -1,0 +1,3 @@
+# How to organize folders in project
+
+...
