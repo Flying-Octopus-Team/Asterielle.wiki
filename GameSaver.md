@@ -1,8 +1,13 @@
 # GameSaver.gd
 Skrypt odpowiada za zapisywanie i wczytywanie danych gracza. Zapisuje je co jedną sekundę i wczytuje je po uruchomieniu gry.
 
-#Parametrs
+## Parameters
 
 | Type | Name | Description |
 |-|-|-|
-| `Array of Stat` | `stats` | Array of all stats that Elf has, should not be modified |
+| `const` | `SAVE_PATH` | Ścieżka, gdzie ma być utworzony plik z danymi gracza, z niego są wczytywane i w nim są zapisywane dane gracza |
+| `typ` | `nazwa` | opis |
+| `typ` | `nazwa` | opis |
+| `typ` | `nazwa` | opis |
+| `typ` | `nazwa` | opis |
+| `typ` | `nazwa` | opis |
