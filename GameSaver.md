@@ -1,5 +1,5 @@
 # GameSaver.gd
-Skrypt odpowiada za zapisywanie i wczytywanie danych gracza. Zapisuje je co jedną sekundę i wczytuje je po uruchomieniu gry.
+Skrypt odpowiada za zapisywanie i wczytywanie danych gracza. Zapisuje je co jedną sekundę (func _process(delta)) i wczytuje je po uruchomieniu gry (func _ready). Dodatkowo umożliwia zresetowanie gry.
 
 ## Parameters
 
@@ -15,6 +15,19 @@ Skrypt odpowiada za zapisywanie i wczytywanie danych gracza. Zapisuje je co jedn
 
 | Type | Name | Description |
 |-|-|-|
-| `void` | `_process` | opis |
-| `void` | `save_game` | opis |
-| `void` | `load_game` | opis |
+| `void` | `save_game` | Zapisuje dane gracza w pliku |
+| `Array List` | `load_player_data` | zwraca dane gracza |
+| `void` | `load_game` | Wczytuje dane gracza z pliku |
+| `void` | `load_offline_time(time)` | Wczytuje dane gracza |
+| `void` | `load_golds_on_second(gold_on_second)` | Wczytuje dane gracza |
+| `void` | `load_xp_on_second(xp_on_second)` | Wczytuje dane gracza |
+| `void` | `load_gold(gold)` | Wczytuje dane gracza |
+| `void` | `load_gold_and_reward(gold, gold_on_second)` | Wczytuje dane gracza |
+| `void` | `load_xp(xp)` | Wczytuje dane gracza |
+| `void` | `load_xp_and_reward(xp, xp_on_second)` | Wczytuje dane gracza |
+| `void` | `load_silver_moon(silver_moon)` | Wczytuje dane gracza |
+| `void` | `load_hp(hp)` | Wczytuje dane gracza |
+| `void` | `load_level(level)` | Wczytuje dane gracza |
+| `void` | `load_elf_stats(elf_stat)` | Wczytuje dane gracza |
+| `void` | `load_helth_potion(helth_potion)` | Wczytuje dane gracza |
+| `void` | `load_price(price)` | Wczytuje dane gracza |
