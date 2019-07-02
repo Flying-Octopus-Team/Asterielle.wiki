@@ -12,7 +12,9 @@ Skrypt odpowiada za zapisywanie i wczytywanie danych gracza. Zapisuje je co jedn
 | `float` | `OFFINE_BONUS_XP_RATIO` | współczynnik doświadczenia gracza które jest zdobywane podczas jego nieobecności. Ta liczba (zazwyczaj ze zboru x ∈ (0,1) ) jest mnożona przez `xp_on_second` oraz `offline_time` |
 
 ## Methods
+
 | Type | Name | Description |
 |-|-|-|
-| `typ` | `nazwa` | opis |
-| `typ` | `nazwa` | opis |
+| `void` | `_process` | opis |
+| `void` | `save_game` | opis |
+| `void` | `load_game` | opis |
