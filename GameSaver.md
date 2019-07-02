@@ -18,18 +18,18 @@ Skrypt odpowiada za zapisywanie i wczytywanie danych gracza. Zapisuje je co jedn
 | `void` | `save_game` | Zapisuje dane gracza w pliku |
 | `Array List` | `load_player_data` | zwraca dane gracza |
 | `void` | `load_game` | Wczytuje dane gracza z pliku |
-| `void` | `load_offline_time(time)` | Wczytuje dane gracza |
-| `void` | `load_golds_on_second(gold_on_second)` | Wczytuje dane gracza |
-| `void` | `load_xp_on_second(xp_on_second)` | Wczytuje dane gracza |
-| `void` | `load_gold(gold)` | Wczytuje dane gracza |
-| `void` | `load_gold_and_reward(gold, gold_on_second)` | Wczytuje dane gracza |
-| `void` | `load_xp(xp)` | Wczytuje dane gracza |
-| `void` | `load_xp_and_reward(xp, xp_on_second)` | Wczytuje dane gracza |
-| `void` | `load_silver_moon(silver_moon)` | Wczytuje dane gracza |
-| `void` | `load_hp(hp)` | Wczytuje dane gracza |
-| `void` | `load_level(level)` | Wczytuje dane gracza |
-| `void` | `load_elf_stats(elf_stat)` | Wczytuje dane gracza |
-| `void` | `load_helth_potion(helth_potion)` | Wczytuje dane gracza |
-| `void` | `load_price(price)` | Wczytuje dane gracza |
+| `void` | `load_offline_time(time)` | ustawia `offline_time`|
+| `void` | `load_golds_on_second(gold_on_second)` | ustawia `golds_on_second`|
+| `void` | `load_xp_on_second(xp_on_second)` | ustawia `xp_on_second`|
+| `void` | `load_gold(gold)` | ustawia `gold`|
+| `void` | `load_gold_and_reward(gold, gold_on_second)` | dodaje do `gold` `gold_reward`|
+| `void` | `load_xp(xp)` | ustawia `xp`|
+| `void` | `load_xp_and_reward(xp, xp_on_second)` | dodaje do `xp` `xp_reward`|
+| `void` | `load_silver_moon(silver_moon)` | ustawia `silver_moon`|
+| `void` | `load_hp(hp)` | ustawia `hp`|
+| `void` | `load_level(level)` | ustawia `level`|
+| `void` | `load_elf_stats(elf_stat)` | ustawia `elf_stats`|
+| `void` | `load_helth_potion(helth_potion)` | ustawia `helth_potion`|
+| `void` | `load_price(price)` | ustawia `price`|
 | `void` | `revival_reset` | Resetuje wszystkie dane gracza do wartości domyślnych OPRÓCZ srebrnych księżycy|
 | `void` | `hard_reset` | Resetuje wszystkie dane gracza do wartości domyślnych |
