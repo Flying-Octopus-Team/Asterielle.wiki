@@ -31,3 +31,5 @@ Skrypt odpowiada za zapisywanie i wczytywanie danych gracza. Zapisuje je co jedn
 | `void` | `load_elf_stats(elf_stat)` | Wczytuje dane gracza |
 | `void` | `load_helth_potion(helth_potion)` | Wczytuje dane gracza |
 | `void` | `load_price(price)` | Wczytuje dane gracza |
+| `void` | `revival_reset` | Resetuje wszystkie dane gracza do wartości domyślnych OPRÓCZ srebrnych księżycy|
+| `void` | `hard_reset` | Resetuje wszystkie dane gracza do wartości domyślnych |
